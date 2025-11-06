@@ -1,7 +1,26 @@
 .design{
     font-size: 40px;
-    color: #4CAF50;
+    color: orange;
     text-align: center;
     margin-top: 20%;
-
+    background-color: black;
+    border: 2px solid orange;
+}
+.sabi{
+    font-size: 50px;
+    color: rgb(244, 130, 8);
+    text-align: center;
+    margin-top: 5%;
+    border-color: rgb(235, 151, 16);
+   /* border: 2px solid orange;*/
+}
+.button{
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 20px;
+    color: white;
+    background-color: orange;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
 }
